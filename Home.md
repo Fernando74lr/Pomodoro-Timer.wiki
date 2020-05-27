@@ -16,3 +16,4 @@ It was developed by Francesco Cirillo in the late 1980s. A timer is used to divi
 # This is how it looks like. Hope you try it and like it!
 
 ## Timer workspace.
+[[GitHub_Pomodoro_Timer_Wiki/timer_zone.PNG]]
