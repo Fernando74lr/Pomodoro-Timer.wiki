@@ -1,0 +1,18 @@
+# Pomodoro Timer Wi## ki
+
+## Description
+This is a Pomodoro's timer bases on the Pomodoro's technique invented by Francesco Cirillo. This web-app is one of my projects in my #100DaysOfCode challenge. I hope you enjoy it and better organize your time when you are working.
+
+## Pomodoro Timer
+Is an easy way to organize your time for work using a looping pomodoro timer to boost your efficiency.
+
+## Technique
+The Pomodoro Technique is a method to improve the administration of the time dedicated to an activity.
+
+It was developed by Francesco Cirillo in the late 1980s. A timer is used to divide time into indivisible intervals, called pomodoros, of 25 minutes of activity, followed by 5 minutes of rest, with longer pauses every four pomodoros.
+
+***
+
+# This is how it looks like. Hope you try it and like it!
+
+## Timer workspace.
