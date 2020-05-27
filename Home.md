@@ -1,4 +1,4 @@
-# Pomodoro Timer Wi## ki
+# Pomodoro Timer Wiki
 
 ## Description
 This is a Pomodoro's timer bases on the Pomodoro's technique invented by Francesco Cirillo. This web-app is one of my projects in my #100DaysOfCode challenge. I hope you enjoy it and better organize your time when you are working.
@@ -15,5 +15,17 @@ It was developed by Francesco Cirillo in the late 1980s. A timer is used to divi
 
 # This is how it looks like. Hope you try it and like it!
 
-## Timer workspace.
-[[GitHub_Pomodoro_Timer_Wiki/timer_zone.PNG]]
+## Timer Workspace.
+![timer_zone](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/timer_zone.PNG)
+
+## Navbar Modals
+![modals](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/modals.PNG)
+
+## To Do List.
+![to_do_list](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/to_do_list.PNG)
+
+## Kanban Management.
+![kanban_mode](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/kanban_mode.PNG)
+
+## Footer.
+![footer](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/Footer.PNG)
