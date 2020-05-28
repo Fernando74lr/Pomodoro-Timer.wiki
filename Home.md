@@ -24,6 +24,14 @@ It was developed by Francesco Cirillo in the late 1980s. A timer is used to divi
 ## To Do List.
 ![to_do_list](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/to_do_list.PNG)
 
+## Simple break alert.
+![break_time_alert](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/break_time_alert.PNG)
+
+![break_time_timer](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/break_time_timer.PNG)
+
+## Long break alert.
+![long_break](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/long_break.PNG)
+
 ## Kanban Management.
 ![kanban_mode](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/kanban_mode.PNG)
 
