@@ -27,5 +27,11 @@ It was developed by Francesco Cirillo in the late 1980s. A timer is used to divi
 ## Kanban Management.
 ![kanban_mode](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/kanban_mode.PNG)
 
+## Progress bar.
+![progress_bar](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/progress_bar.PNG)
+
+## Success All Work Done.
+![sweet_alert_all_work_done](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/sweet_alert_all_work_done.PNG)
+
 ## Footer.
 ![footer](https://raw.githubusercontent.com/Fernando74lr/Pomodoro_Timer/master/GitHub_Pomodoro_Timer_Wiki/Footer.PNG)
